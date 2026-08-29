@@ -1,0 +1,8 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.almaestilo/newswake",
+  "description": "News momentum + what-changed outcome tools for agents. Signals + links, ~296 sources.",
+  "version": "0.1.0",
+  "repository": { "url": "https://github.com/almaestilo/newswake", "source": "github" },
+  "remotes": [ { "type": "streamable-http", "url": "https://newswake-ajq8t.ondigitalocean.app/mcp" } ]
+}
